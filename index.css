@@ -1,0 +1,16 @@
+body{
+  font-family: sans-serif;
+  margin: 0;
+  background-color: #9dc2b7;
+}
+
+/*Зроби цей сайт красивим 😉*/
+ .hero-section{
+     background-image:url("Sea-of-Sorrow.jpg");
+     background-repeat: no-repeat;
+     background-size: cover;
+     background-position: center;
+ }
+ .color-red{
+     background-color: #fca292;
+ }
